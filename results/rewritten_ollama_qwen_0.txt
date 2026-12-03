@@ -1,0 +1,47 @@
+ORIGINAL TITLE: Microsoft Studios Ninja Theory and Double Fine Also Reportedly Under Threat of Closure
+
+ORIGINAL ARTICLE:
+Hellblade developer Ninja Theory and Psychonauts developer Double Fine are reportedly among the studios fighting to avoid closure as Microsoft makes significant cuts to the Xbox business.
+
+Bloomberg reported that Compulsion, Ninja Theory, and Double Fine are all negotiating with Microsoft to potentially go independent, although doing so would still likely result in significant layoffs.
+
+Earlier today, The Game Business reported that Xbox Game Studios boss Craig Duncan had stepped down, then Kotaku reported that South of Midnight developer Compulsion was under threat of closure. Now, Bloomberg is reporting that pretty much all Microsoft-owned studios are concerned about what happens next, with Ninja Theory and Double Fine named as being in talks with their parent company.
+
+IGN has asked Microsoft for comment.
+
+Just last week, new Xbox boss Asha Sharma warned of a company "reset" that most took as a signal that Microsoft planned big layoffs and studio closures. One analyst told IGN "the studios most exposed are brilliant for prestige and rotten for the spreadsheet." Microsoft was then said to be speeding up development on new The Elder Scrolls, Fallout, and Halo games as it considered restructuring or even spinning off its gaming branch.
+
+UK studio Ninja Theory is behind the technically impressive Hellblade franchise, which has struggled for commercial success. The developer announced sequel Senua just over a week ago at the Xbox Games Showcase reveal event. It is unclear what will happen to the game now. Earlier this year Double Fine, which is behind the Psychonauts franchise, released online multiplayer pottery party brawler Kiln. Like Double Fine's 2025 effort, Keeper, Kiln failed to make an impression.
+
+Sharma's ground-shaking memo revealed that Microsoft's gaming business currently has a 3% accountability margin (assumed to mean profit margin), which is down year-on-year. "Excluding Activision Blizzard King, over the past five years, we have spent over $20 billion on ongoing investments in our content, platform, and hardware subsidy, but our annual revenue has declined nearly half a billion during that time. Going forward, this cannot continue," Sharma said.
+
+Every Video Game Franchise Xbox Owns After Acquiring Activision Blizzard View 70 Images
+
+Following the release of the memo, Microsoft CEO Satya Nadella said "there's more monetization of Xbox games happening on YouTube" than at Xbox , adding that the Xbox team needed to figure out how to "innovate both in hardware, as well as in the games, going forward in an economically viable way."
+
+"No one can accuse Microsoft of not having invested for the last 25 years," Nadella added. "Now, we have to turn this into a sustainable business that delivers what is fundamentally one of the best sources of entertainment, still."
+
+Today's news marks a significant U-turn on Xbox brand sentiment, after Sharma had started to turn core fans around with a number of crowd-pleasing changes such as the decision to make The Coalition's Gears of War: E-Day and inXile's Clockworld Revolution console exclusives. The Xbox layoffs are expected to come into effect at the end of Microsoft's financial year on June 30.
+
+Wesley is Director, News at IGN. Find him on Twitter at @wyp100. You can reach Wesley at wesley_yinpoole@ign.com or confidentially at wyp100@proton.me.
+
+GENERATED TITLE:
+Xbox Game Studios Faces Major Restructuring as Key Studios Seek Independence Amid Profitability Concerns
+
+REWRITTEN ARTICLE:
+Bloomberg reported that Compulsion, Ninja Theory, and Double Fine are negotiating with Microsoft to potentially go independent, though doing so would still likely result in significant layoffs. Earlier this year, Double Fine’s Psychonauts franchise faced scrutiny, while Compulsion’s South of Midnight project was under threat of closure. Bloomberg now confirms that Xbox Game Studios boss Craig Duncan has stepped down, and the company is reportedly concerned about the future of its owned studios. Ninja Theory and Double Fine are among those in talks with Microsoft, reflecting broader uncertainty within the gaming division.  
+
+The Xbox Game Studios division, led by Asha Sharma, has faced mounting pressure as Microsoft restructures its gaming business. Sharma’s recent memo highlighted a 3% accountability margin (profit margin) for the division, down year-on-year, amid a $20 billion investment in content, platform, and hardware subsidies over the past five years. “Excluding Activision Blizzard King, we have spent over $20 billion on ongoing investments but our annual revenue has declined nearly half a billion during that time,” Sharma stated. The memo also emphasized the need to “innovate both in hardware and games” to ensure economic viability.  
+
+Microsoft CEO Satya Nadella acknowledged the company’s long-term investments but stressed the need to “turn this into a sustainable business.” Nadella noted that YouTube’s monetization of Xbox games exceeds that of Xbox itself, urging the Xbox team to explore new avenues for revenue. The memo also signaled a shift in Xbox’s brand perception, as Sharma implemented crowd-pleasing changes like console exclusives for Gears of War: E-Day and Clockworld Revolution. However, the layoffs are expected to impact the Xbox division, with the financial year ending June 30.  
+
+Ninja Theory, known for its technically advanced Hellblade franchise, is facing challenges as its sequel Senua remains uncertain in the market. The developer announced the game at the Xbox Games Showcase, but its commercial success remains unclear. Double Fine, behind Psychonauts and Kiln, has struggled to secure critical acclaim for its 2025 effort, Keeper, and its online multiplayer game, Kiln.  
+
+The restructuring efforts are part of Microsoft’s broader strategy to streamline its gaming division, which has seen significant cuts to its Xbox business. The layoffs and studio closures are seen as necessary steps to align the division with evolving market demands and financial realities. While the exact terms of the negotiations remain undisclosed, the situation underscores the precarious position of Xbox-owned studios in a rapidly changing gaming landscape.
+
+--- METADATA ---
+Source: IGN Articles
+URL: https://www.ign.com/articles/ninja-theory-and-double-fine-also-reportedly-under-threat-of-closure-as-xbox-studios-fight-for-survival
+Model: qwen3:1.7b
+Mode: ollama_qwen
+Time Taken: 175.31s

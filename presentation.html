@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewsIntel — AI Presentation</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #0a0e1a;
+    color: #e8ecf4;
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+  }
+
+  .slide {
+    display: none;
+    width: 100vw;
+    height: 100vh;
+    padding: 60px 100px;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .slide.active { display: flex; }
+
+  .slide-1 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0f1b3d 40%, #1a1040 100%);
+    align-items: center;
+    text-align: center;
+  }
+
+  .slide-2 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0d1f2d 50%, #0a1628 100%);
+  }
+
+  .slide-3 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #101830 50%, #0e1225 100%);
+  }
+
+  .slide-4 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0f1d35 50%, #0a1628 100%);
+  }
+
+  .slide-5 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #14102a 50%, #1a1040 100%);
+  }
+
+  .slide-6 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0d2030 50%, #0a1828 100%);
+  }
+
+  .slide-7 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #101530 50%, #0f1225 100%);
+  }
+
+  .slide-8 {
+    background: linear-gradient(135deg, #0a0e1a 0%, #0f1b3d 40%, #1a1040 100%);
+    align-items: center;
+    text-align: center;
+  }
+
+  .accent-line {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #4facfe, #6a82fb);
+    border-radius: 2px;
+    margin-bottom: 28px;
+  }
+
+  .accent-line.center { margin: 0 auto 28px; }
+
+  .slide-tag {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: #4facfe;
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 16px;
+    letter-spacing: -0.02em;
+  }
+
+  h1 .highlight {
+    background: linear-gradient(90deg, #4facfe, #6a82fb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.01em;
+  }
+
+  h2 .highlight {
+    background: linear-gradient(90deg, #4facfe, #6a82fb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .subtitle {
+    font-size: 1.15rem;
+    font-weight: 300;
+    color: #8b95a8;
+    line-height: 1.6;
+    max-width: 600px;
+  }
+
+  .subtitle.center { margin: 0 auto; }
+
+  .points {
+    list-style: none;
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .points li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: #c5cdd8;
+  }
+
+  .points li .dot {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4facfe, #6a82fb);
+    margin-top: 8px;
+  }
+
+  .points li strong {
+    color: #e8ecf4;
+    font-weight: 600;
+  }
+
+  .pipeline {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 30px;
+    max-width: 700px;
+  }
+
+  .pipeline-step {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 0;
+  }
+
+  .pipeline-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4facfe, #6a82fb);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #0a0e1a;
+    flex-shrink: 0;
+  }
+
+  .pipeline-text {
+    font-size: 0.95rem;
+    color: #c5cdd8;
+    line-height: 1.45;
+  }
+
+  .pipeline-text strong {
+    color: #e8ecf4;
+  }
+
+  .pipeline-arrow {
+    width: 32px;
+    display: flex;
+    justify-content: center;
+    color: #2a3a5c;
+    font-size: 0.75rem;
+    padding: 2px 0;
+  }
+
+  .formula-box {
+    background: rgba(79, 172, 254, 0.06);
+    border: 1px solid rgba(79, 172, 254, 0.15);
+    border-radius: 10px;
+    padding: 20px 28px;
+    margin-top: 24px;
+    max-width: 620px;
+  }
+
+  .formula-box .formula {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #4facfe;
+    font-family: 'Inter', monospace;
+    letter-spacing: 0.02em;
+  }
+
+  .formula-box .formula-desc {
+    font-size: 0.85rem;
+    color: #7a8599;
+    margin-top: 8px;
+    line-height: 1.5;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 30px;
+  }
+
+  .col-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 12px;
+    padding: 28px;
+  }
+
+  .col-card h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #4facfe;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .col-card .points { margin-top: 0; gap: 12px; }
+  .col-card .points li { font-size: 0.95rem; }
+
+  .nav {
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    display: flex;
+    gap: 10px;
+    z-index: 100;
+  }
+
+  .nav button {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.05);
+    color: #8b95a8;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav button:hover {
+    background: rgba(79, 172, 254, 0.15);
+    color: #4facfe;
+    border-color: rgba(79, 172, 254, 0.3);
+  }
+
+  .slide-counter {
+    position: fixed;
+    bottom: 38px;
+    left: 40px;
+    font-size: 0.75rem;
+    color: #3a4560;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    z-index: 100;
+  }
+
+  .title-meta {
+    margin-top: 36px;
+    font-size: 0.85rem;
+    color: #4a5568;
+    font-weight: 400;
+    line-height: 1.8;
+  }
+
+  .thankyou h1 {
+    font-size: 4rem;
+    margin-bottom: 12px;
+  }
+
+  .thankyou .subtitle {
+    max-width: 500px;
+  }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: Title -->
+<div class="slide slide-1 active" data-slide="1">
+  <div class="slide-tag">Artificial Intelligence Project</div>
+  <h1><span class="highlight">NewsIntel</span></h1>
+  <p class="subtitle center">AI-Powered News Aggregation, Rewriting &amp; Classification Platform</p>
+  <div class="title-meta">
+    Individual Project &nbsp;&bull;&nbsp; AI Subject &nbsp;&bull;&nbsp; 50 Marks
+  </div>
+</div>
+
+<!-- SLIDE 2: Introduction -->
+<div class="slide slide-2" data-slide="2">
+  <div class="slide-tag">About Me</div>
+  <div class="accent-line"></div>
+  <h2>Introduction</h2>
+  <ul class="points">
+    <li><span class="dot"></span><span><strong>Name:</strong> [Your Name]</span></li>
+    <li><span class="dot"></span><span><strong>Roll No:</strong> [Your Roll Number]</span></li>
+    <li><span class="dot"></span><span><strong>Class:</strong> [Your Class / Division]</span></li>
+    <li><span class="dot"></span><span><strong>Subject:</strong> Artificial Intelligence</span></li>
+    <li><span class="dot"></span><span><strong>Project:</strong> NewsIntel &mdash; AI-Powered News Platform</span></li>
+  </ul>
+</div>
+
+<!-- SLIDE 3: Project Introduction -->
+<div class="slide slide-3" data-slide="3">
+  <div class="slide-tag">What Is NewsIntel</div>
+  <div class="accent-line"></div>
+  <h2>Project Introduction</h2>
+  <ul class="points">
+    <li><span class="dot"></span><span>An automated system that fetches news from <strong>12 RSS feeds</strong> across the internet</span></li>
+    <li><span class="dot"></span><span>Uses <strong>Gemma 3</strong> (a neural network by Google) to <strong>rewrite articles</strong> in original words</span></li>
+    <li><span class="dot"></span><span>Uses <strong>TF-IDF + Naive Bayes</strong> to automatically <strong>classify articles</strong> into 6 categories</span></li>
+    <li><span class="dot"></span><span>Displays everything on a modern <strong>React web frontend</strong> with search and category filtering</span></li>
+    <li><span class="dot"></span><span>Entire pipeline runs automatically every 30 minutes with <strong>zero manual work</strong></span></li>
+  </ul>
+</div>
+
+<!-- SLIDE 4: Pipeline Flow -->
+<div class="slide slide-4" data-slide="4">
+  <div class="slide-tag">How It Works</div>
+  <div class="accent-line"></div>
+  <h2>System Pipeline</h2>
+  <div class="pipeline">
+    <div class="pipeline-step">
+      <div class="pipeline-num">1</div>
+      <div class="pipeline-text"><strong>Fetch</strong> &mdash; Collect articles from 12 RSS news feeds</div>
+    </div>
+    <div class="pipeline-arrow">&darr;</div>
+    <div class="pipeline-step">
+      <div class="pipeline-num">2</div>
+      <div class="pipeline-text"><strong>Extract</strong> &mdash; Download full text, images, headings, tables</div>
+    </div>
+    <div class="pipeline-arrow">&darr;</div>
+    <div class="pipeline-step">
+      <div class="pipeline-num">3</div>
+      <div class="pipeline-text"><strong>Clean</strong> &mdash; Remove ads, navigation junk, and unwanted elements</div>
+    </div>
+    <div class="pipeline-arrow">&darr;</div>
+    <div class="pipeline-step">
+      <div class="pipeline-num">4</div>
+      <div class="pipeline-text"><strong>Rewrite</strong> &mdash; Gemma 3 neural network rewrites article in new words</div>
+    </div>
+    <div class="pipeline-arrow">&darr;</div>
+    <div class="pipeline-step">
+      <div class="pipeline-num">5</div>
+      <div class="pipeline-text"><strong>Classify</strong> &mdash; TF-IDF + Naive Bayes predicts the category</div>
+    </div>
+    <div class="pipeline-arrow">&darr;</div>
+    <div class="pipeline-step">
+      <div class="pipeline-num">6</div>
+      <div class="pipeline-text"><strong>Store &amp; Serve</strong> &mdash; Save to MongoDB &rarr; Flask API &rarr; React Frontend</div>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 5: Gemma Rewriting -->
+<div class="slide slide-5" data-slide="5">
+  <div class="slide-tag">AI Model 1</div>
+  <div class="accent-line"></div>
+  <h2>Article Rewriting with <span class="highlight">Gemma 3</span></h2>
+  <ul class="points">
+    <li><span class="dot"></span><span>Gemma 3 is a <strong>Transformer neural network</strong> by Google with 4 billion parameters</span></li>
+    <li><span class="dot"></span><span>Uses <strong>self-attention</strong> &mdash; reads every word in relation to every other word to understand context</span></li>
+    <li><span class="dot"></span><span>Runs <strong>locally</strong> on the machine via Ollama &mdash; no cloud API needed</span></li>
+    <li><span class="dot"></span><span>Generates text <strong>one word at a time</strong>, predicting the most likely next word</span></li>
+    <li><span class="dot"></span><span><strong>Output:</strong> New title + 3 story highlights + fully rewritten article</span></li>
+  </ul>
+  <div class="formula-box">
+    <div class="formula">Temperature = 0.2 (low randomness &rarr; factual output)</div>
+    <div class="formula-desc">Lower temperature makes the model pick the most probable next word, keeping the output accurate and factual.</div>
+  </div>
+</div>
+
+<!-- SLIDE 6: Classification -->
+<div class="slide slide-6" data-slide="6">
+  <div class="slide-tag">AI Model 2</div>
+  <div class="accent-line"></div>
+  <h2>Classification with <span class="highlight">TF-IDF + Naive Bayes</span></h2>
+  <div class="two-col">
+    <div class="col-card">
+      <h3>Step 1 &mdash; TF-IDF</h3>
+      <ul class="points">
+        <li><span class="dot"></span><span>Converts text into <strong>numbers</strong> (10,000-dim vector)</span></li>
+        <li><span class="dot"></span><span><strong>TF</strong> = how often a word appears in this article</span></li>
+        <li><span class="dot"></span><span><strong>IDF</strong> = how rare that word is across all articles</span></li>
+        <li><span class="dot"></span><span>Important words get <strong>high scores</strong>, common words get <strong>low</strong></span></li>
+      </ul>
+    </div>
+    <div class="col-card">
+      <h3>Step 2 &mdash; Naive Bayes</h3>
+      <ul class="points">
+        <li><span class="dot"></span><span>Uses <strong>Bayes' Theorem</strong> to find the most probable category</span></li>
+        <li><span class="dot"></span><span>Calculates probability for each of <strong>6 categories</strong></span></li>
+        <li><span class="dot"></span><span>Picks the one with <strong>highest probability</strong></span></li>
+        <li><span class="dot"></span><span>Also outputs a <strong>confidence score</strong></span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="formula-box">
+    <div class="formula">P(Category | Words) = P(Category) &times; P(w&#8321;|Category) &times; P(w&#8322;|Category) &times; ...</div>
+    <div class="formula-desc">Categories: Technology &nbsp;&bull;&nbsp; Business &nbsp;&bull;&nbsp; Sports &nbsp;&bull;&nbsp; Entertainment &nbsp;&bull;&nbsp; Science &nbsp;&bull;&nbsp; World</div>
+  </div>
+</div>
+
+<!-- SLIDE 7: Future Scope -->
+<div class="slide slide-7" data-slide="7">
+  <div class="slide-tag">What's Next</div>
+  <div class="accent-line"></div>
+  <h2>Future Scope</h2>
+  <ul class="points">
+    <li><span class="dot"></span><span><strong>Sentiment Analysis</strong> &mdash; Detect if articles are positive, negative, or neutral</span></li>
+    <li><span class="dot"></span><span><strong>Multi-language Support</strong> &mdash; Translate and serve articles in multiple languages</span></li>
+    <li><span class="dot"></span><span><strong>User Personalization</strong> &mdash; Recommend articles based on reading history</span></li>
+    <li><span class="dot"></span><span><strong>Cloud Deployment</strong> &mdash; Deploy using Docker for public access</span></li>
+  </ul>
+</div>
+
+<!-- SLIDE 8: Thank You -->
+<div class="slide slide-8 thankyou" data-slide="8">
+  <div class="accent-line center"></div>
+  <h1>Thank <span class="highlight">You</span></h1>
+  <p class="subtitle center">Questions &amp; Discussion</p>
+</div>
+
+<!-- Navigation -->
+<div class="slide-counter"><span id="current">1</span> / 8</div>
+<div class="nav">
+  <button onclick="changeSlide(-1)">&larr;</button>
+  <button onclick="changeSlide(1)">&rarr;</button>
+</div>
+
+<script>
+  let current = 1;
+  const total = 8;
+
+  function changeSlide(dir) {
+    const next = current + dir;
+    if (next < 1 || next > total) return;
+    document.querySelector('.slide[data-slide="' + current + '"]').classList.remove('active');
+    current = next;
+    document.querySelector('.slide[data-slide="' + current + '"]').classList.add('active');
+    document.getElementById('current').textContent = current;
+  }
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') {
+      e.preventDefault();
+      changeSlide(1);
+    }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      changeSlide(-1);
+    }
+  });
+</script>
+
+</body>
+</html>

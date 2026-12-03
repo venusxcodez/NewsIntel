@@ -1,0 +1,51 @@
+ORIGINAL TITLE: US promises $1bn in security aid to Colombia as new rightwing president pledges drugs crackdown
+
+ORIGINAL ARTICLE:
+The ​Trump administration plans to provide $1bn in security assistance to the ⁠government of Colombia’s new ​rightwing ‌president, the US state department announced, soon after Abelardo De La ‌Espriella was sworn in and used his inaugural speech to pledge a vigorous fight against drug trafficking, as well as austerity measures to restore confidence in the economy.
+
+De La Espriella, 48, won June’s runoff election with ⁠promises to crack down on armed groups, shrink ⁠the state by as much as 40% and ​revive the oil and gas sector.
+
+“I have come to close a long chapter of national resignation and, together with the people, embark on the most profound transformation ⁠of our destiny,” De La Espriella said at the Pichincha Battalion military base in Cali after being sworn in on Friday.
+
+“I send a firm message to the Colombian people: the time has come to restore order, authority and freedom,” said De La Espriella, who received the endorsement of Donald Trump before his runoff election.
+
+“Members of criminal gangs and narco-terrorist groups have two choices: submit to the ⁠rule of law or face the determined response of the Colombian state and its security forces,” the new president told assembled troops at the base during a 75-minute speech, adding the option of peace talks with armed groups had been “completely exhausted”.
+
+The US ⁠state department said in a statement on Friday: ⁠“As a cornerstone of this renewed partnership, the United States, working with Congress, ‌intends to announce $1 billion in assistance ​as part of a security package to support ⁠President de la Espriella’s ​Administration in ​achieving ​our shared goals.”
+
+De La Espriella’s ​election is part of a rightward shift rippling across Latin America. In Peru, Argentina, Chile, Ecuador, Bolivia and Panama, weak ‌economies and rising crime have reshaped voter priorities, allowing once-fringe ‌hard-right candidates to gain traction by promising crackdowns amid a global rise of rightwing nationalism.
+
+View image in fullscreen Abelardo de la Espriella (C) salutes during the military recognition ceremony as part of the presidential inauguration day in Cali, Colombia. Photograph: Leonardo Castañeda/Getty Images
+
+De La Espriella could push through some of his policies via decree, but analysts say many of his proposals will require backing from a divided congress and could ‌be watered down in negotiations.
+
+The new president vowed to “definitively eradicate the scourge of illicit crops”, saying he would use aerial herbicides that did not harm human health or the environment to destroy coca, the plant used to make cocaine. In one of his first acts as president, Colombia would join the Shield of the Americas program founded by Trump, he said.
+
+Before his inauguration, he held bilateral meetings with ​the king of Spain and the presidents of Argentina, Ecuador, Chile, Paraguay and Panama. Also attending was Gianni Infantino, the embattled head of Fifa, football’s world governing body, while the US sent a delegation headed by the acting attorney general, Todd Blanche.
+
+De La Espriella has blamed former president Gustavo Petro, who has not recognised the new president’s victory, for an expansion of armed groups, and narrowly defeated leftist Senator Ivan Cepeda – a Petro ally – in the runoff.
+
+Cepeda led a morning march on Friday in Barranquilla, where he told demonstrators that the country’s opposition would work to defend democracy and called for peaceful civil disobedience.
+
+With Reuters
+
+GENERATED TITLE:
+Colombia Receives $1 Billion in Security Assistance as Rightwing Government Takes Office
+
+REWRITTEN ARTICLE:
+The United States is providing Colombia with $1 billion in security assistance following the inauguration of President Abelardo De La Espriella. According to a statement from the State Department, this funding will be part of a broader package aimed at supporting the administration’s goals, particularly in combating drug trafficking. De La Espriella, who won June's runoff election with promises to aggressively fight armed groups and implement significant economic reforms, delivered an inaugural speech emphasizing “order, authority, and freedom” for the Colombian people.
+
+The new president, 48 years old, stated that criminal gangs and narcotics organizations have two options: comply with the law or face a determined response from Colombia’s security forces. He also announced the country's planned participation in the Shield of the Americas program, established by Donald Trump.  “The time has come to restore order,” De La Espriella declared during a 75-minute address at a military base in Cali.
+
+As part of this renewed partnership, Congress will contribute to the security package. However, analysts suggest that many of De La Espriella’s policy proposals – including a potential reduction in state spending as high as 40% and a revival of the oil and gas sector – will require congressional approval and could face negotiation hurdles.  The president intends to eradicate illicit crops using aerial herbicides deemed safe for human health and the environment, and he has joined the Shield of the Americas program.
+
+Prior to his inauguration, De La Espriella held meetings with the King of Spain, as well as presidents from Argentina, Ecuador, Chile, Paraguay, and Panama, alongside Gianni Infantino, the head of FIFA. The US delegation included Todd Blanche, the acting attorney general.  De La Espriella has blamed former President Gustavo Petro for expanding armed groups and narrowly defeated Senator Ivan Cepeda – a Petro ally – in the runoff election. Cepeda led a march in Barranquilla expressing opposition to the new government’s victory and calling for peaceful civil disobedience.
+
+Reuters reports that this shift towards a rightwing government is part of a larger trend across Latin America, driven by economic challenges and rising crime rates.  Countries like Peru, Argentina, Chile, Ecuador, Bolivia, and Panama have seen similar voter priorities emerge, allowing hard-right candidates to gain prominence.
+
+--- METADATA ---
+Source: World news | The Guardian
+URL: https://www.theguardian.com/world/2026/aug/08/us-promises-1bn-in-security-aid-to-colombia-as-new-rightwing-president-pledges-drugs-crackdown
+Model: gemma3:4b
+Mode: ollama_gemma
+Time Taken: 228.45s

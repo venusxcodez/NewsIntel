@@ -1,0 +1,3 @@
+feedparser==6.0.12
+newspaper3k==0.2.8
+sgmllib3k==1.0.0
